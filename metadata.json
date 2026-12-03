@@ -1,0 +1,6 @@
+{
+  "name": "Inicio - Roblox",
+  "description": "Interfaz visual de la página de inicio de Roblox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

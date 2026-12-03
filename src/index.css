@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #ffffff;
+    color: #191b1d;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Subtle slim scrollbars matching the desktop web layout */
+.rbx-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.rbx-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rbx-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+.rbx-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
